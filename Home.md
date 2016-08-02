@@ -31,3 +31,7 @@ blue.
 
 ## Third view
 ![](https://github.com/san25dec/Trifocal-Tensor-Estimation/blob/master/Results3.jpg)
+
+#References:
+
+Robust Parameterization and Computation of the Trifocal Tensor: P.H.S Torr, A. Zisserman
